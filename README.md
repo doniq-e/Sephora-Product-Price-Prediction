@@ -109,62 +109,15 @@ Linear Regression, K Nearest Neighbours, Random Forest, Ridge Regression, Suppor
 
 
 
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
+| Metric | Random Forest | XGBoost |
+|---|---|---|
+| Test MAE ($) | **13.94** | 16.13 |
+| Train MAE ($) | 8.61 | 14.64 |
+| Test RMSE ($) | **26.99** | 29.63 |
+| Train RMSE ($) | 18.60 | 26.04 |
+| Test R² | **0.65** | 0.58 |
+| Train R² | 0.85 | 0.70 |
 
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Random Forest</th>
-      <th>XGBoost</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>Test MAE ($)</th>
-      <td>13.941891</td>
-      <td>16.125940</td>
-    </tr>
-    <tr>
-      <th>Train MAE ($)</th>
-      <td>8.605707</td>
-      <td>14.644382</td>
-    </tr>
-    <tr>
-      <th>Test RMSE ($)</th>
-      <td>26.992080</td>
-      <td>29.627258</td>
-    </tr>
-    <tr>
-      <th>Train RMSE ($)</th>
-      <td>18.604751</td>
-      <td>26.036951</td>
-    </tr>
-    <tr>
-      <th>Test R2</th>
-      <td>0.654387</td>
-      <td>0.583610</td>
-    </tr>
-    <tr>
-      <th>Train R2</th>
-      <td>0.847793</td>
-      <td>0.701897</td>
-    </tr>
-  </tbody>
-</table>
-</div>
 
 
 
