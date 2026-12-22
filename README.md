@@ -125,6 +125,7 @@ Linear Regression, K Nearest Neighbours, Random Forest, Ridge Regression, Suppor
 - Consider expanding the EDA sections
 - Predict the log price
 - Try different models
+- Try SHAP feature analysis
 
 ---
 
